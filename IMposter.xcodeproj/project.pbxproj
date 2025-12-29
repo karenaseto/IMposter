@@ -6,6 +6,22 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		9C37FD562EFF5FE9003CA58C /* IMposterApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C37FD552EFF5FE9003CA58C /* IMposterApp.swift */; };
+		9C37FD582EFF5FE9003CA58C /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C37FD572EFF5FE9003CA58C /* HomeView.swift */; };
+		9C37FD862EFFF5E0003CA58C /* RulesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C37FD852EFFF5DC003CA58C /* RulesView.swift */; };
+		9C37FD8B2EFFF612003CA58C /* PlayerSetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C37FD8A2EFFF60C003CA58C /* PlayerSetupView.swift */; };
+		9C37FD8D2EFFF65A003CA58C /* PlayerNamesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C37FD8C2EFFF652003CA58C /* PlayerNamesView.swift */; };
+		9C37FD8F2EFFF666003CA58C /* ResultsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C37FD8E2EFFF65F003CA58C /* ResultsView.swift */; };
+		9C37FD912EFFF676003CA58C /* GameView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C37FD902EFFF66B003CA58C /* GameView.swift */; };
+		9C37FD932EFFF681003CA58C /* RoleRevealView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C37FD922EFFF67C003CA58C /* RoleRevealView.swift */; };
+		9C37FD952EFFF79F003CA58C /* Player.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C37FD832EFFF5B4003CA58C /* Player.swift */; };
+		9C37FD972EFFF98C003CA58C /* GameState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C37FD962EFFF986003CA58C /* GameState.swift */; };
+		9C37FD992F00A820003CA58C /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C37FD982F00A81C003CA58C /* Theme.swift */; };
+		9C37FD9B2F010A70003CA58C /* Category.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C37FD9A2F010A6E003CA58C /* Category.swift */; };
+		9C37FD9F2F010AFB003CA58C /* CategorySelectView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C37FD9E2F010AF7003CA58C /* CategorySelectView.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		9C37FD602EFF5FEA003CA58C /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -25,8 +41,21 @@
 
 /* Begin PBXFileReference section */
 		9C37FD522EFF5FE9003CA58C /* IMposter.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = IMposter.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		9C37FD552EFF5FE9003CA58C /* IMposterApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IMposterApp.swift; sourceTree = "<group>"; };
+		9C37FD572EFF5FE9003CA58C /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
 		9C37FD5F2EFF5FEA003CA58C /* IMposterTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = IMposterTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		9C37FD692EFF5FEA003CA58C /* IMposterUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = IMposterUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		9C37FD832EFFF5B4003CA58C /* Player.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Player.swift; sourceTree = "<group>"; };
+		9C37FD852EFFF5DC003CA58C /* RulesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RulesView.swift; sourceTree = "<group>"; };
+		9C37FD8A2EFFF60C003CA58C /* PlayerSetupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerSetupView.swift; sourceTree = "<group>"; };
+		9C37FD8C2EFFF652003CA58C /* PlayerNamesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerNamesView.swift; sourceTree = "<group>"; };
+		9C37FD8E2EFFF65F003CA58C /* ResultsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResultsView.swift; sourceTree = "<group>"; };
+		9C37FD902EFFF66B003CA58C /* GameView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameView.swift; sourceTree = "<group>"; };
+		9C37FD922EFFF67C003CA58C /* RoleRevealView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoleRevealView.swift; sourceTree = "<group>"; };
+		9C37FD962EFFF986003CA58C /* GameState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameState.swift; sourceTree = "<group>"; };
+		9C37FD982F00A81C003CA58C /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		9C37FD9A2F010A6E003CA58C /* Category.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Category.swift; sourceTree = "<group>"; };
+		9C37FD9E2F010AF7003CA58C /* CategorySelectView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategorySelectView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -75,6 +104,10 @@
 		9C37FD492EFF5FE9003CA58C = {
 			isa = PBXGroup;
 			children = (
+				9C37FD982F00A81C003CA58C /* Theme.swift */,
+				9C37FD7E2EFFF48E003CA58C /* Views */,
+				9C37FD7D2EFFF489003CA58C /* Models */,
+				9C37FD7C2EFFF482003CA58C /* App */,
 				9C37FD542EFF5FE9003CA58C /* IMposter */,
 				9C37FD622EFF5FEA003CA58C /* IMposterTests */,
 				9C37FD6C2EFF5FEA003CA58C /* IMposterUITests */,
@@ -90,6 +123,79 @@
 				9C37FD692EFF5FEA003CA58C /* IMposterUITests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		9C37FD7C2EFFF482003CA58C /* App */ = {
+			isa = PBXGroup;
+			children = (
+				9C37FD552EFF5FE9003CA58C /* IMposterApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		9C37FD7D2EFFF489003CA58C /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				9C37FD9A2F010A6E003CA58C /* Category.swift */,
+				9C37FD962EFFF986003CA58C /* GameState.swift */,
+				9C37FD832EFFF5B4003CA58C /* Player.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		9C37FD7E2EFFF48E003CA58C /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				9C37FD9D2F010AEE003CA58C /* Category */,
+				9C37FD822EFFF4B2003CA58C /* Game */,
+				9C37FD812EFFF4AE003CA58C /* Setup */,
+				9C37FD802EFFF4A8003CA58C /* Rules */,
+				9C37FD7F2EFFF4A1003CA58C /* Home */,
+				9C37FD572EFF5FE9003CA58C /* HomeView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		9C37FD7F2EFFF4A1003CA58C /* Home */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		9C37FD802EFFF4A8003CA58C /* Rules */ = {
+			isa = PBXGroup;
+			children = (
+				9C37FD852EFFF5DC003CA58C /* RulesView.swift */,
+			);
+			path = Rules;
+			sourceTree = "<group>";
+		};
+		9C37FD812EFFF4AE003CA58C /* Setup */ = {
+			isa = PBXGroup;
+			children = (
+				9C37FD8C2EFFF652003CA58C /* PlayerNamesView.swift */,
+				9C37FD8A2EFFF60C003CA58C /* PlayerSetupView.swift */,
+			);
+			path = Setup;
+			sourceTree = "<group>";
+		};
+		9C37FD822EFFF4B2003CA58C /* Game */ = {
+			isa = PBXGroup;
+			children = (
+				9C37FD922EFFF67C003CA58C /* RoleRevealView.swift */,
+				9C37FD902EFFF66B003CA58C /* GameView.swift */,
+				9C37FD8E2EFFF65F003CA58C /* ResultsView.swift */,
+			);
+			path = Game;
+			sourceTree = "<group>";
+		};
+		9C37FD9D2F010AEE003CA58C /* Category */ = {
+			isa = PBXGroup;
+			children = (
+				9C37FD9E2F010AF7003CA58C /* CategorySelectView.swift */,
+			);
+			path = Category;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -236,6 +342,19 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				9C37FD582EFF5FE9003CA58C /* HomeView.swift in Sources */,
+				9C37FD8F2EFFF666003CA58C /* ResultsView.swift in Sources */,
+				9C37FD8B2EFFF612003CA58C /* PlayerSetupView.swift in Sources */,
+				9C37FD932EFFF681003CA58C /* RoleRevealView.swift in Sources */,
+				9C37FD992F00A820003CA58C /* Theme.swift in Sources */,
+				9C37FD562EFF5FE9003CA58C /* IMposterApp.swift in Sources */,
+				9C37FD8D2EFFF65A003CA58C /* PlayerNamesView.swift in Sources */,
+				9C37FD862EFFF5E0003CA58C /* RulesView.swift in Sources */,
+				9C37FD972EFFF98C003CA58C /* GameState.swift in Sources */,
+				9C37FD9F2F010AFB003CA58C /* CategorySelectView.swift in Sources */,
+				9C37FD952EFFF79F003CA58C /* Player.swift in Sources */,
+				9C37FD912EFFF676003CA58C /* GameView.swift in Sources */,
+				9C37FD9B2F010A70003CA58C /* Category.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
